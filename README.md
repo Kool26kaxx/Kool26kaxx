@@ -31,7 +31,7 @@ My work focuses on:
 
 ## Featured Projects
 
-### K-Sense Digital Plumb Meter
+### Digital Plumb Meter
 
 ESP32-based digital alignment and plumb measurement system using precision inclination sensors, Nextion HMI, MQTT, battery monitoring, calibration storage, and edge connectivity.
 
