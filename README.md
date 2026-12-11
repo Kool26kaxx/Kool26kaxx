@@ -1,5 +1,5 @@
 ## Hi there 👋
-# Hi, I'm Akash Kulkarni 👋
+
 
 ### Embedded Firmware and IoT Engineer
 
