@@ -89,7 +89,7 @@ My work focuses on connecting sensors, microcontrollers, communication protocols
 
 ## 🚀 Featured Projects
 
-### 📐 K-Sense Digital Plumb Meter
+### 📐 Digital Plumb Meter
 
 ESP32-based digital alignment and plumb measurement system using precision inclination sensors, Nextion HMI, MQTT, battery monitoring, calibration storage, and edge connectivity.
 
@@ -129,13 +129,11 @@ ESP32-based optical receiver for detecting a modulated laser signal using photod
 Key areas:
 
 - OPA2380 transimpedance amplifier
-- 8 kHz laser modulation
 - AC-coupled signal acquisition
 - CD74HC4067 multiplexers
 - ADC sampling
 - Signal-strength analysis
 - Laser detection and confidence calculation
-- Plumb measurement display
 
 ---
 
